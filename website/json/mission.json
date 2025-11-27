@@ -1,0 +1,45 @@
+{
+  "title": "Our Mission",
+  "publish-date": "2025-09-25",
+  "authors": [
+    {
+      "name": "Dr. Colorman",
+      "headshot": {
+        "src": "png/Dr-Colorman-avatar.png",
+        "alt": "Dr. Colorman in lab coat with blue tie",
+        "aspect-ratio": "1:1"
+      }
+    },
+    {
+      "name": "Mrs. Dr. Colorman",
+      "headshot": {
+        "src": "png/Mrs-Dr_Colorman.png",
+        "alt": "Mrs. Dr. Colorman in golden faux fox fur and chandelier earrings",
+        "aspect-ratio": "2:3"
+      }
+    }
+  ],
+  "executive-summary": {
+    "text": "ColorMeToo exists to restore clarity, dignity, and editorial integrity for men who’ve been underserved by systems that drift. We don’t simplify—we clarify. Every rule is built to survive scrutiny, empower inheritance, and eliminate guesswork.",
+    "style": "highlight"
+  },
+  "body": [
+    "We build systems that don’t unravel. Editorial logic that’s modular, reversible, and immune to silent failure.",
+    "Color workflows that honor perceptual equity—not commercial drift. Validation rules that respect intelligence, not guesswork.",
+    "This isn’t branding. It’s legacy. Every pixel, every rule, every editorial decision is built to empower—and built to last.",
+    {
+      "type": "html",
+      "speaker": "Mrs. Dr. Colorman",
+      "content": "<strong>Mrs. Dr. Colorman:</strong> Dahling, ze most elegant system is one zat needs no explanation. It just vorks."
+    },
+        {
+      "type": "html",
+      "speaker": "Mrs. Dr. Colorman",
+      "content": "<strong>Mrs. Dr. Colorman:</strong> Sweetie, the most elegant system is one that needs no explanation. It just works."
+    },
+    {
+      "type": "html",
+      "content": "<strong>Dr. Colorman:</strong> We don’t chase trends. We build systems that outlive them."
+    }
+  ]
+}

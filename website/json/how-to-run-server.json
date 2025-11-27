@@ -1,0 +1,33 @@
+{
+  "title": "How to Run the Node.js Server",
+  "render-mode": "essay",
+  "primary-author": "Dr. Colorman",
+  "publish-date": "August 30, 2025",
+  "revised-date": "August 31, 2025",
+  "executive-summary": {
+    "text": "This guide walks you through launching your local Node.js server using Visual Studio Code. It’s quick, clean, and essential for testing your site offline.",
+    "style": "highlight"
+  },
+  "body": [
+    {
+      "type": "html",
+      "content": "<p>Open Visual Studio Code.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>Open your project folder in VS Code (e.g., E:/Color Me Too/Website/website).</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>From the menu, go to View &gt; Terminal to open the integrated terminal.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>In the terminal, type the following command and press Enter:<br><code>node js/server.js</code></p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>The server will start if everything is set up correctly.</p>"
+    }
+  ]
+}

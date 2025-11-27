@@ -1,0 +1,153 @@
+/* 1) Design tokens */
+:root {
+  /* Fluid type scale with clamp(min, vw, max) */
+  --step--1: clamp(0.9rem, 0.85rem + 0.2vw, 1rem);
+  --step-0:  clamp(1rem,  0.9rem + 0.6vw, 1.125rem);
+  --step-1:  clamp(1.25rem, 1.05rem + 1vw, 1.5rem);
+  --step-2:  clamp(1.5rem,  1.2rem + 1.4vw, 1.875rem);
+  --step-3:  clamp(1.875rem, 1.4rem + 2vw, 2.25rem);
+
+  /* Spacing scale (fluid-ish via ems) */
+  --space-1: 0.5rem;
+  --space-2: 0.75rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+
+  /* Layout max width */
+  --wrap: 1200px;
+
+  /* Colors (swap for your theme) */
+  --bg: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --brand: #2563eb;
+  --surface: #f6f7f9;
+  --border: #e5e7eb;
+
+  /* Card rounding & shadows */
+  --radius: 12px;
+  --shadow: 0 1px 2px rgba(0,0,0,.05), 0 4px 12px rgba(0,0,0,.06);
+}
+
+/* 2) Base reset + typography */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+html:focus-within { scroll-behavior: smooth; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji";
+  font-size: var(--step-0);
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+img, svg, video, canvas { display: block; max-width: 100%; height: auto; }
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: var(--step-3); line-height: 1.15; margin: 0 0 var(--space-3); }
+h2 { font-size: var(--step-2); margin: var(--space-4) 0 var(--space-2); }
+p { margin: 0 0 var(--space-3); color: var(--text); }
+figure { margin: 0 0 var(--space-4); }
+figcaption { color: var(--muted); font-size: var(--step--1); margin-top: var(--space-1); }
+
+/* 3) Helpers */
+.wrap {
+  width: min(100% - 2rem, var(--wrap));
+  margin-inline: auto;
+}
+.skip-link {
+  position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;
+}
+.skip-link:focus { left: 0; top: 0; width: auto; height: auto; padding: .5rem 1rem; background: #000; color: #fff; }
+
+/* 4) Header & Nav */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: saturate(120%) blur(4px);
+}
+.site-header .wrap {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) 0;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: .6rem; font-weight: 700;
+}
+.brand img { width: clamp(28px, 5vw, 40px); height: auto; }
+.nav-toggle {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: .4rem .6rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.site-nav { display: none; }
+.site-nav ul {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; gap: .25rem;
+}
+.site-nav a {
+  display: block; padding: .5rem .75rem; border-radius: 8px;
+}
+.site-nav a:hover { background: var(--surface); }
+
+/* Larger than 768px: show nav inline */
+@media (min-width: 48rem) {
+  .site-header .wrap {
+    grid-template-columns: auto 1fr auto;
+  }
+  .nav-toggle { display: none; }
+  .site-nav { display: block; }
+  .site-nav ul { display: flex; gap: .5rem; }
+}
+
+/* 5) Main layout: mobile-first stack */
+.layout {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+}
+/* At 900px+, move to 2-column with sidebar */
+@media (min-width: 56.25rem) {
+  .layout {
+    grid-template-columns: 1fr minmax(260px, 340px);
+    align-items: start;
+  }
+}
+.content { min-width: 0; }
+.sidebar { min-width: 0; }
+
+/* Cards and lists */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+  box-shadow: var(--shadow);
+}
+.list-plain { list-style: none; padding: 0; margin: 0; }
+.list-plain li + li { margin-top: .4rem; }
+
+/* 6) Footer */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: var(--space-4) 0;
+  color: var(--muted);
+  font-size: var(--step--1);
+  background: var(--bg);
+}
+
+/* 7) Utilities */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}

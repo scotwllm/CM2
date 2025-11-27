@@ -1,0 +1,50 @@
+{
+  "title": "What is color?",
+  "primary-author": "Dr. Colorman",
+  "secondary-author": "Mrs. Dr. Colorman",
+  "publish-date": "2025-09-22",
+  "teaser": "Are apples red? No. Are grapes purple? No. Is the sky blue? No. Is the ocean blue? No.",
+  "executive-summary": {
+    "style": "highlight",
+    "text": "Winter is the most popular season, but not because it is inherently better than the others. Our species evolved a couple of hundred thousand years ago, and we spent most of that time naked. We lived in equatorial regions exposed to high levels of ultraviolet radiation. Dark hair, skin, and eyes was essential protection from this harmful radiation. Our species began as Winters."
+  },
+  "blocks": [
+    
+    "Color is whatever our parents teach us it is. Color happens when electric signals reach the part of our brain that interprets them. In theory, one could stimulate that portion of the brain with electrodes, and even the blind could see them. More precisely, they could experience the sensation of seeing color. If they were totally blind from birth, they would not know what the sensation meant. It would be like waking up in a country where no one speaks a language you understand. You’d experience a lot of sound, but not know what it means.",
+    
+    "Babies around the world learn colors in the same order. The first is black (darkness), which they experience in the womb. The next is white (light) when they open their eyes for the first time after being born. New sensations flood their brain. To measure the degree of change in sensation, scientists use the term Delta E. Delta is the Greek symbol for ‘change,’ and ‘E’ is the initial letter in the German word ‘empfindung,’ which means sensation. You don’t have to memorize this, but it helps to know that we can measure color changes with great precision.",
+    
+    "As you can imagine, the change in sensation when experiencing light for the first time can be overwhelming. That sensation is one of the first things babies learn to control. All they have to do is close their eyes. Babies also discover that when they feel uncomfortable, crying makes the discomfort go away. Have you ever noticed that babies don’t start to cry when their eyes are closed? They feel like they’re back in the womb, where they understand whatever it is that babies understand. When their eyes are open, all the new sensations require their brain to work harder to classify and categorize incoming data. Babies are lazy. They don’t want to do that, so they cry and close their eyes. But every time their eyes are open, a bit more information gets stored. Soon, a familiar pattern of sensations becomes ‘Mommy.’",
+    
+    "The first actual color babies learn is red. Cultures around the world universally consider red to be highly important, perhaps because of its connection to blood or ripe fruit. But not everyone sees red the same way. Some people live with color vision deficiency (CVD), also known as color blindness. Most commonly, they have trouble distinguishing between red and green. It may be hard to believe if you don’t have CVD, but it’s been scientifically proven. Despite being just as intelligent as anyone else, they don’t experience the same difference in sensation that most people do.",
+    
+    "Babies learn the rest of the colors in a similar order, depending on what their culture considers important. You may have heard that the ancient Greeks couldn’t see blue. That’s not true. They could see it, but they didn’t have a word for it. They didn’t see the need to give it a name. In Japan, blue and green were considered the same color until a few centuries ago. When Japan began trading internationally, it introduced the concept of green and gave it a name: ‘midori.’ Even today, some parts of Japan use traffic lights that are red, yellow, and blue.",
+    
+    "Gender plays a role, too. Girls tend to name and distinguish more colors than boys. That’s not because girls are naturally better at seeing color -- it’s because nearly 100% of girls have normal color vision versus 94% of boys. About 6% of boys live with color vision deficiency (CVD). People often say girls are better at colors, but it’s mostly a statistical illusion. If you only compare those with normal color vision, boys and girls are equally capable. The problem is that CVD disproportionately affects boys because the genetic code for normal color vision is located on the X chromosome. Boys only get one X chromosome, and if it’s missing specific genes, they don’t have a backup. Girls get two X chromosomes, so even if one is missing some genes or they’re defective, the version on the other X chromosome usually makes up for it.",
+    
+    "Mathematically, girls, on average, appear to be better at perceiving and describing color. However, when we compare the 100% of girls with normal color vision with the 94% of boys who also possess it, boys with normal vision are just as capable. They just haven’t always been taught the same vocabulary or awareness.",
+    
+    "That brings us to something meaningful. Girls experience a world with more nuanced descriptions of colors. They are more familiar with the terminology used in art, emotion, and the mixing of pigments. They are expected to transform their face by applying colors. They are tempted from an early age to change their hair color because, after all, blonds have more fun. There’s a fine line between looking gorgeous and looking ridiculous. When you think about it, they’re under a lot of pressure to make the right choices. It can impact their ability to find a suitable mate and pass their genes on to a future generation.",
+    
+    "It’s not easy to get color right. Variability in the printing process means that the same color may appear differently depending on the type of media it is printed on. The color on paper appears differently from the color on screen. Many colors get their names from multicolored fruits and vegetables. Peaches range from pale yellow to burgundy, yet people use ‘peachy’ as a description of skin tone. Describing purple as the color of grapes is going to confuse the heck out of someone who grew up with green table grapes. A girl from New York and a girl from France might imagine two very different versions of ‘chartreuse.’ By necessity, girls invest a lot of time in understanding color.",
+    
+    "Boys, on the other hand, usually grow up knowing about a dozen colors. That’s both a blessing and a curse. It’s a blessing because they rarely argue over whether something is ‘seafoam green’ or ‘sage.’ The 49ers, Cardinals, Commanders (formerly Redskins), Buccaneers, and Falcons all wear red. Tomato red and berry red are just red. It’s a curse because they miss out on the full spectrum of sensations that color can bring. One can’t fully feel what one can’t fully articulate.",
+    
+    "This website aims to find a middle ground—showing boys, girls, men, and women how to enjoy the full range of color in a way that we, and our electronic devices, can all agree on.",
+
+    {
+      "type": "persona-note",
+      "persona": "Mrs. Dr. Colorman",
+      "note": "I don't know nossing 'bout virthing no babeez.",
+      "side": "left",
+      "avatar": "png/Mrs-Dr-colorman-avatar.png"
+    },
+    {
+      "type": "persona-note",
+      "persona": "Dr. Colorman",
+      "note": "All this baby talk is going to cost me something sparkly from the jewelry store to get Ja Ja out of her funk.",
+      "side": "right",
+      "avatar": "png/Dr-colorman-avatar.png"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Proofreading Modules</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <h1>Proofreading Modules</h1>
+  <ul id="pdf-list"></ul>
+
+  <script>
+    fetch('json/proofreading.json')
+      .then(res => res.json())
+      .then(files => {
+        const ul = document.getElementById('pdf-list');
+        files.forEach(file => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = `pdfs/${file}`;
+          a.textContent = file.replace(/_/g, ' ').replace('.pdf', '');
+          li.appendChild(a);
+          ul.appendChild(li);
+        });
+      });
+  </script>
+</body>
+</html>

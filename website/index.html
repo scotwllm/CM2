@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ColorMeToo</title>
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/chatbox.css" />
+</head>
+<body>
+<div class="container">
+<header class="header-content">
+  <div class="header-flex">
+    <a href="index.html"><img src="png/logo.png" alt="Color Me Too logo" class="logo" /></a>
+    <div id="nav-placeholder"></div>
+
+<script src="js/nav-loader.js"></script>
+  </div>
+</header>
+
+<div class="layout">
+  <main class="main-content">
+    <!-- Optional featured article teaser -->
+    <section class="main-teaser" id="main-teaser">
+      <!-- You can populate this later if needed -->
+    </section>
+
+    <!-- Teaser grid for dynamic injection -->
+    <section class="teaser-grid" id="teaser-grid">
+      <!-- Teaser blocks will be injected by index-loader.js -->
+    </section>
+  </main>
+
+  <aside id="chatbox-container"></aside>
+</div>
+</div>
+
+<script src="js/index-loader.js"></script>
+<script src="js/daymod4.js"></script>
+<script src="js/chatbox-loader.js"></script>
+<script src="js/translator.js"></script>
+<script src="js/translator-rules.js"></script>
+</body>
+</html>

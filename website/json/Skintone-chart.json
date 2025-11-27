@@ -1,0 +1,44 @@
+{
+  "title": "What is seasonal color analysis?",
+  "primary-author": "Dr. Colorman",
+  "secondary-author": "Mrs. Dr. Colorman",
+  "publish-date": "2025-09-20",
+  "teaser": "Maybe you've seen them. They're usually women. They've often lived quite a long time. Their eyebrows are arched. Lips perfectly outlined. Cheeks chiseled. Not a hair out of place. Dressed better than anyone else in the room. They never heard the rule about taking off one accessory before going out.",
+  "executive-summary": {
+    "style": "highlight",
+    "text": "You may have heard the saying, 'He who doesn't know what he wants works the hardest.' No? Well now you have. Maybe you heard the one about 'You should make your decisions as early as possible. That way you won't have to make them when under pressure.' Never heard that one, either? It's not surprising because I just made them up."
+  },
+  "body": [
+        {
+      "type": "html",
+      "content": "<img src='png/Skintone-chart-0.png' alt='Skintone chart for page color index 0' style='max-width:100%; width:600px; height:auto;'>"
+    },
+    
+
+    "Seasonal color analysis is about making your decisions about color early in an environment free of stress. You can change your mind later if you want to. Having gone through the process of analysis and implementation, you know what you need to do if you decide you don't like your original choices.",
+
+    "Making your color decisions this way will save you some serious money. You know how expensive last minute and impulse purchases can be. You've probably got some in the back of your closet or the bottom of your drawer. Closet compost. It's like the residents of the Isle of Misfit Toys, hoping and praying that Santa will take them to a forever home this year. Closet compost gets excited on laundry day.",
+
+    "Seasonal color analysis as we know it today is based on two personal characteristics. One is the visual temperature. Skin color, like any color, is found on a color wheel. It has a hue range of approximately 10°–30°. It's a happy coincidence that cooler skin tones have lower numbers than warmer skin tones. The color is determined by the ratio of pheomelanin and eumelanin in the skin. Pheomelanin has an extra atom of sulfur, which makes it a bit yellow.",
+
+    "The other characteristic is the degree of reflectance or absorption of light that hits it. Some people reflect (or reject) a lot of the light that hits them. Some absorb a lot of it in the shallow layers of their skin, preventing it from reaching the deeper levels where it can damage our DNA. We'll go into these topics in depth in other articles on this site.",
+
+    "There are many ways to determine your skin color. Some analysts drape colored fabrics on their client and try to guess whether they like what they see. Some may take a picture and use a color picker in photo editing software such as Photoshop. Many people have gotten results they're happy with using the draping method. Many, however, find that method too subjective, and the results are not replicable when performed by a different analyst. Using technology in the second method is more objective; however it is subject to garbage in / garbage out problems. Digital cameras alter the images they take to make them look more pleasing to the average person. That renders them useless in scientific applications because they alter the data. On top of that, the light source changes the image colors. Taking the photo with a 24-color or gray card can help the analyst correct the image colors closer to what was really captured, but not perfectly.",
+
+    "Here is the method I use. It eliminates the subjectivity of the draping method and the errors built into the Photoshop color picker system. I place a photospectrometer (Spectro 1 Pro) against my skin, turn on the iphone app, click the button on the Spectro 1 Pro, and wait a few seconds. The iPhone app will display the closest paint color it finds. This is a tool professional painters use to match colors. Along with the paint recommendation, it displays a hex code, and below that, the sRGB code. You get numbers. Reliable numbers. The Spectro 1 measured your skin color in controlled lighting.",
+
+    "With the sRGB values, I create a solid color fill layer over the skin color chart above. I set the blend mode to Difference. Where there is no difference between the two layers, the screen turns black. To make it easier to see, I add a white layer above it and set the blend mode to color. This takes away any confusing color information. I add a threshold adjustment layer, move the slider all the way to the left, and gradually move it to the right. Where the screen turns black first, that's your skin tone. Add a color sampler marker where the black first showed up. Turn off all the layers except for the skin tone chart.  ",
+
+     {
+      "type": "html",
+      "content": "<img src='png/threshold.png' alt='Skintone chart results' style='max-width:100%; width:600px; height:auto;'>"
+    },
+    "The row in the middle that has cooler, neutral, and warmer on it is at the midpoint of human luminance. It's not the average, it represents the midpoint between lightest and darkest. The column in the middle (with reflective, neutral, and absorbant) represents the transition point between cooler and warmer skin tones. ",
+
+    "You may be tempted to sample your skin tones from different parts of your body. Go for it. Keep one thing in mind, though -- no one cares about the color of your elbows. Attitudes about eye contact vary by culture around the world. In general, Americans love it. To us, eyes are the windows to our souls. It makes sense to want your eyes to 'pop.' Therefore, the most important skin tones to sample are around the eyes, especially the cheeks. "
+
+    
+
+    
+  ]
+}

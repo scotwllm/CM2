@@ -1,0 +1,23 @@
+{
+  "title": "Why so many logos?",
+"authors": [
+  { "name": "Dr. Colorman" }
+],
+  "publish-date": "2025-09-24",
+  "teaser": "Why does this website change colors every day?",
+  "executive-summary": {
+  "text": "The website cycles daily through four color palettes, Winter, Spring, Summer, and Autumn. If you don't care for today's colors, come back tomorrow. The seasonal color palettes are great for those projects that need a lot of cohesive colors.  ",
+  "style": "highlight"
+},
+
+  "body": [
+    {
+      "type": "html",
+      "content": "<p>Seasonal color analysis is about more than just what shirt color to wear. It touches on all aspects of your life that involve color. What colors should you use in a Powerpoint presentation? What color car should you buy? What colors will look good in an Excel chart with you standing in front of it? What color should you paint your home? What color linens? Furniture? Dog? Cat?</p>"
+    },
+    {
+        "type": "html",
+        "content": "<p>We want to demonstrate that all colors are beautiful when they're hanging out with their friends. Sometimes you need to share a space with someone from a different season. If you understand your color needs and your partner's color needs, you will be able to find a solution you will both be happy with. Maybe not ecstatic, but happy is good enough.</p>"
+    }
+  ]
+}

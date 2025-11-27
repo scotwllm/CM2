@@ -1,0 +1,35 @@
+<!-- article-template.html -->
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article</title>
+
+  <!-- Link to site-wide CSS -->
+  <link rel="stylesheet" href="../css/site.css" />
+
+  <!-- JavaScript to handle seasonal logic and includes -->
+  <script src="../assets/season.js" defer></script>
+  <script src="../assets/load-article.js" defer></script>
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <!-- Load site header -->
+  <div data-include="../partials/header.html"></div>
+
+  <!-- Main content area: article and chat sidebar -->
+  <main class="wrap columns" style="margin-top: 2rem;">
+    <article id="article-content" class="card" style="max-width: 700px; padding: 2rem 1rem;">
+      <p>Loading article...</p>
+    </article>
+
+    <aside class="card">
+      <p>This is the chatbox area.</p>
+    </aside>
+  </main>
+
+  <!-- Load site footer -->
+  <div data-include="../partials/footer.html"></div>
+</body>
+</html>

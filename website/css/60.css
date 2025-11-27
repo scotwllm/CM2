@@ -1,0 +1,82 @@
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 2rem;
+  background-color: #fff;
+  color: #222;
+}
+
+#title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+#publish-date,
+#byline {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+#executive-summary {
+  font-size: 1.1rem;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  border-left: 4px solid #c49a6c;
+  background-color: #fdf8f2;
+}
+
+#executive-summary.highlight {
+  background-color: #fff8e6;
+  border-left-color: #e0b97f;
+}
+
+/* === Persona Notes === */
+.persona-note {
+  display: flex;
+  align-items: flex-start;
+  margin: 2rem 0;
+  padding: 1rem;
+  background-color: #f9f4ee;
+  border-radius: 8px;
+  max-width: 800px;
+  box-sizing: border-box;
+}
+
+.persona-note.left {
+  flex-direction: row;
+}
+
+.persona-note.right {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.persona-avatar {
+  width: 100px;
+  height: auto;
+  object-fit: cover;
+  flex-shrink: 0;
+  display: block;
+}
+
+.persona-text-wrapper {
+  flex: 1;
+  margin-left: 1rem;
+  margin-right: 1rem;
+}
+
+.persona-name {
+  margin: 0 0 0.5rem 0;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.persona-text {
+  margin: 0;
+  font-style: italic;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support Our Work</title>
+  <link rel="stylesheet" href="css/site.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+    .page-wrapper {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>
+      <div class="header-content">
+        <img src="png/logo.png" alt="Color Me Too" class="logo" />
+        <nav>
+          <a href="#">Link 1</a>
+          <a href="#">Link 2</a>
+          <a href="#">Link 3</a>
+        </nav>
+        <button class="hamburger">☰</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <main class="main-content">
+        <h1 id="title"></h1>
+        <p id="byline"></p>
+        <p id="executive-summary"></p>
+        <div id="body"></div>
+        <p class="published-date">Published: <span id="publish-date"></span></p>
+        <p class="copyright">&copy; 2025 ColorMeToo.com. All rights reserved.</p>
+      </main>
+
+      <aside class="chatbox">
+        <div class="chatbox-title">Ask Anything. We're Listening.</div>
+        <div class="chat-messages" id="chat-messages"></div>
+        <div class="chat-input">
+          <input type="text" id="chat-input" placeholder="Type a message..." />
+          <button id="send-button">Send</button>
+        </div>
+      </aside>
+    </div>
+
+    <p class="daymod4result"></p>
+  </div>
+
+  <!-- External scripts only -->
+  <script src="js/daymod4.js"></script>
+  <script src="js/template-loader.js"></script>
+  <script src="js/chatbox.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "title": "Vy Ve Vear Pants",
+"authors": [
+  { "name": "Mrs. Dr. Colorman" }
+],
+  "publish-date": "2025-09-03",
+  "teaser": "There is nothing as elegant as a naked man running as fast as he can.",
+  "executive-summary": {
+  "text": "We don’t wear pants for modesty. We wear them to prevent inefficient status inflation. Ancient Greeks sculpted small suguelundid not out of shame, but to celebrate power refined to its most efficient form. ",
+  "style": "highlight",
+  "class": "translate"
+},
+
+  "body": [
+        {
+      "type": "persona-note",
+      "persona": "Mrs. Dr. Colorman",
+      "avatar": "png/MrsDrColormanTest1.png",
+      "note": "Sweetie. Let me teach to you elegance, OK? The most elegant thing in the world is a naked man running as fast as he can. Let me finish. Elegance is not compression -- that’s for trash compactors. Elegance is distillation. The diamond is pure carbon, arranged so perfectly it becomes light itself. Programmers use the word 'elegant' for code that expresses truth with no excess. Ancient Greeks knew this. They sculpted the human form to reveal clarity, not decoration. Elegance is not softness. It is truth. It is purity. It is the moment when nothing can be removed -- because everything left is essential.",
+      "side": "right",
+      "class": "translate"
+    },
+    {
+      "type": "html",
+      "content": "<p class='translate'>Ancient Greeks understood elegance. They sculpted men with small suguelundid because they valued efficiency—not indulgence. The ideal male body was compact, powerful, and refined. suguelundid served two functions: procreation and excretion. Anything more was considered excessive.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p class='translate'>Today, we grant oversized anatomy preferred status, even when it offers no greater return. This misallocation of resources is detrimental to society. More attention, more opportunity, more status—without proportional contribution. Less resources for those who could create more.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p class='translate'>And that, my dear, is why we wear pants. Not just for modesty—but to level the playing field. To prevent spectacle from distorting value. To protect elegance from being drowned in noise. Elegance is not about size. It is about efficiency. It is about truth.</p>"
+    }
+  ]
+}

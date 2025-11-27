@@ -1,0 +1,109 @@
+/* ====== Base Reset ====== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  min-height: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ====== Seasonal Backgrounds ====== */
+body.season-winter {
+  background: #eecec3 !important;
+  color: #102532 !important;
+}
+
+body.season-spring {
+  background: #f8e6d9 !important;
+  color: #1e3a1f !important;
+}
+
+body.season-summer {
+  background: #f1ddd6 !important;
+  color: #24303a !important;
+}
+
+body.season-autumn {
+  background: #f1d4c1 !important;
+  color: #3b2c1d !important;
+}
+
+/* ====== Layout ====== */
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.columns {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  flex: 1 1 300px;
+}
+
+/* ====== Header ====== */
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+}
+
+/* ====== Navigation ====== */
+.primary-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.primary-nav a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: bold;
+  padding: 0.5rem 0;
+}
+
+/* ====== Search ====== */
+.site-search input[type="search"] {
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* ====== Footer (if needed) ====== */
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+  margin: 2rem 0 1rem;
+}
+
+/* ====== Utility ====== */
+.text-center {
+  text-align: center;
+}

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Our Work</title>
+  <link rel="stylesheet" href="css/site.css">
+<style>
+  body {
+    margin: 0;
+    font-family: sans-serif;
+  }
+
+  .page-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+  }
+
+  .layout {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .layout {
+      flex-direction: row;
+      align-items: flex-start;
+    }
+
+    .main-content {
+      flex: 2;
+    }
+  }
+
+  .main-content  {
+    background-color: rgba(255, 255, 255, 0.50);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+
+ 
+
+  nav a {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+}
+
+nav a:last-child {
+  margin-right: 0;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+.logo {
+  margin-bottom: 0.5rem;
+}
+
+
+</style>
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>
+      <div class="header-content">
+        <img src="logo.png" alt="Color Me Too" class="logo" />
+        <nav>
+          <a href="#">Link 1</a>
+          <a href="#">Link 2</a>
+          <a href="#">Link 3</a>
+        </nav>
+        <button class="hamburger">☰</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <main class="main-content">
+        <h1 id="title"></h1>
+        <p>By: <span id="primary-author"></span> and <span id="secondary-author"></span></p>
+        <p>Published: <span id="publish-date"></span></p>
+        <p>Revised: <span id="revision-date"></span></p>
+        <p id="teaser"></p>
+        <p id="executive-summary"></p>
+        <div id="body"></div>
+      </main>
+
+      <aside class="chatbox">
+        <div class="chat-messages" id="chat-messages"></div>
+<div class="chat-input">
+  <input type="text" id="chat-input" placeholder="Type a message..." />
+  <button id="send-button">Send</button>
+</div>
+      </aside>
+    </div>
+    <p class="daymod4result"></p>
+  </div>
+
+  
+
+  <script src="js/daymod4.js"></script>
+  <script>
+    const n = daymod4(); // expects 0–3
+    document.querySelector('img.logo').src = `png/logo${n}.png`;
+
+    if (n === 1) {
+      document.body.style.backgroundColor = '#f8e6d9';
+      document.body.style.color = '#5F574A';
+    }
+    if (n === 2) {
+      document.body.style.backgroundColor = '#f1ddd6';
+      document.body.style.color = '#446986';
+    }
+    if (n === 3) {
+      document.body.style.backgroundColor = '#f1d4c1';
+      document.body.style.color = '#575046';
+    }
+    if (n === 0) {
+      document.body.style.backgroundColor = '#eecec3';
+      document.body.style.color = '#000000';
+    }
+  </script>
+
+  <script>
+    fetch('json/donate.json')
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById('title').textContent = data["title"];
+        document.title = data["title"];
+        document.getElementById('primary-author').textContent = data["primary-author"];
+        document.getElementById('secondary-author').textContent = data["secondary-author"];
+        document.getElementById('publish-date').textContent = data["publish-date"];
+        document.getElementById('revision-date').textContent = data["revision-date"];
+        document.getElementById('teaser').textContent = data["teaser"];
+        document.getElementById('executive-summary').textContent = data["executive-summary"];
+        const bodyContainer = document.getElementById('body');
+        data["body"].forEach(paragraph => {
+          const p = document.createElement('p');
+          p.innerHTML = paragraph;
+          bodyContainer.appendChild(p);
+        });
+      })
+      .catch(error => console.error('Error loading article:', error));
+  </script>
+  <script>
+  const messages = document.getElementById('chat-messages');
+  const input = document.getElementById('chat-input');
+  const button = document.getElementById('send-button');
+
+  button.addEventListener('click', () => {
+    const text = input.value.trim();
+    if (text) {
+      const p = document.createElement('p');
+      p.textContent = text;
+      messages.appendChild(p);
+      input.value = '';
+      messages.scrollTop = messages.scrollHeight;
+    }
+  });
+
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') button.click();
+  });
+</script>
+</body>
+</html>

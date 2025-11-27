@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seasonal Color Analysis 101 • Color Me Too</title>
+  <meta name="description" content="A friendly intro to seasonal color analysis with the Color Me Too logos, plus a companion piece on the hunter/gatherer/scavenger strategy for finding your visual voice." />
+  <meta property="og:title" content="Seasonal Color Analysis 101 • Color Me Too" />
+  <meta property="og:description" content="A friendly intro to seasonal color analysis with the Color Me Too logos, plus a companion piece on the hunter/gatherer/scavenger strategy for finding your visual voice." />
+  <meta property="og:type" content="article" />
+  <style>
+    :root{
+      --ink:#0f172a;            /* near-black */
+      --muted:#64748b;          /* slate */
+      --bg:#f8fafc;             /* page background */
+      --card:#ffffff;           /* card background */
+      --accent:#4f46e5;         /* accent */
+      --ring: #e2e8f0;          /* subtle stroke */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{position:sticky;top:0;background:rgba(255,255,255,.9);backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid var(--ring);z-index:2}
+    .wrap{max-width:1100px;margin:0 auto;padding:1.25rem}
+    .brand{display:flex;align-items:center;gap:.75rem}
+    .brand img{height:34px}
+    nav{display:flex;gap:1rem;flex-wrap:wrap}
+    main{padding:2rem 0}
+    .grid{display:grid;grid-template-columns:1fr;gap:1.5rem}
+    @media (min-width:900px){.grid{grid-template-columns:2fr 1fr}}
+    .card{background:var(--card);border:1px solid var(--ring);border-radius:14px;padding:1.25rem;box-shadow:0 4px 16px rgba(2,6,23,.06)}
+    h1,h2,h3{line-height:1.2;margin:0 0 .6rem}
+    h1{font-size:clamp(1.6rem,2.6vw,2.2rem)}
+    h2{font-size:clamp(1.3rem,2.2vw,1.6rem);margin-top:1.25rem}
+    h3{font-size:1.05rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+    p{margin:.6rem 0}
+    .logos{display:grid;grid-template-columns:1fr;gap:1rem}
+    @media (min-width:800px){.logos{grid-template-columns:repeat(2,1fr)}}
+    figure{margin:0}
+    figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--ring)}
+    figcaption{font-size:.9rem;color:var(--muted);margin-top:.35rem}
+    .seasons{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+    .pill{display:inline-block;padding:.25rem .6rem;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:.8rem}
+    .callout{border-left:4px solid var(--accent);background:#eef2ff33;padding:.8rem;border-radius:10px}
+    .byline{color:var(--muted);font-size:.9rem}
+    .toc{display:flex;flex-wrap:wrap;gap:.5rem}
+    .toc a{background:#f1f5f9;border:1px solid var(--ring);padding:.35rem .6rem;border-radius:999px}
+    .tag{font-size:.78rem;color:#475569;background:#e2e8f0;border-radius:999px;padding:.2rem .55rem}
+    footer{padding:2rem 0;color:var(--muted)}
+    .kbd{font:600 0.82rem ui-monospace,Menlo,Consolas,monospace;background:#f8fafc;border:1px solid var(--ring);border-bottom-width:2px;border-radius:6px;padding:.12rem .35rem}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand" aria-label="Site header">
+      <img src="/assets/logo-mark.svg" alt="Color Me Too mark" />
+      <strong>Color Me Too</strong>
+      <nav aria-label="Primary">
+        <a href="#seasonal">Seasonal 101</a>
+        <a href="#logos">Logos</a>
+        <a href="#companion">Hunter/Gatherer/Scavenger</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+      <!-- LEFT COLUMN -->
+      <section class="card" id="seasonal" aria-labelledby="h-seasonal">
+        <h1 id="h-seasonal">Seasonal Color Analysis 101</h1>
+        <p class="byline">A friendly primer by Dr. Colorman (with occasional commentary from Mrs. Dr. Colorman — “Ja Ja”).</p>
+        <div class="toc" aria-label="On this page">
+          <a href="#axes">The two axes: Cool/Warm & Reflective/Absorbent</a>
+          <a href="#four">The four seasons at a glance</a>
+          <a href="#neutral">Neutral bridge palettes</a>
+          <a href="#how">How to test yourself</a>
+        </div>
+
+        <article>
+          <h2 id="axes">The two axes: <em>Cool ↔ Warm</em> and <em>Reflective ↔ Absorbent</em></h2>
+          <p>Classic seasonal analysis (popularized by Carole Jackson) sorts people by two coordinates. We keep the temperature axis — <strong>Cool ↔ Warm</strong> — and modernize the value axis: instead of “light/dark,” we say <strong>Reflective ↔ Absorbent</strong>. Reflective colors bounce light and feel airy; absorbent colors drink in light and feel deep and grounded.</p>
+          <div class="callout"><strong>Rule of thumb:</strong> Springs and Summers tend to read as more <em>reflective</em>. Autumns and Winters tend to read as more <em>absorbent</em> (richer, denser). Temperature still matters — it’s just not the whole story.</div>
+
+          <h2 id="four">The four seasons at a glance</h2>
+          <div class="seasons">
+            <div>
+              <h3>Spring</h3>
+              <p class="pill">warm • reflective</p>
+              <p>Clear, lively hues with a sunny glow: warm turquoise, coral, daffodil, bright leaf green. Metals favor shiny gold. Prints feel playful and fresh.</p>
+            </div>
+            <div>
+              <h3>Summer</h3>
+              <p class="pill">cool • reflective</p>
+              <p>Shaded, cool hues with a soft-focus finish: sea-glass, rose, misty blue, lavender-gray. Metals prefer brushed silver/pewter. Prints feel watercolor and blended.</p>
+            </div>
+            <div>
+              <h3>Autumn</h3>
+              <p class="pill">warm • absorbent</p>
+              <p>Rich, grounded hues with depth: russet, olive, teal, pumpkin, espresso. Metals favor antique gold/bronze. Textures love suede, tweed, and wood-grain prints.</p>
+            </div>
+            <div>
+              <h3>Winter</h3>
+              <p class="pill">cool • absorbent</p>
+              <p>High-contrast cools: icy pastels, jewel tones, and crisp neutrals from white through graphite to black. Metals favor chrome/platinum. Prints go graphic.</p>
+            </div>
+          </div>
+
+          <h2 id="logos">The seasonal logos</h2>
+          <p>Use these as quick visual cues. Replace the image sources with your exported logo assets when you upload.</p>
+          <div class="logos">
+            <figure>
+              <img src="/assets/seasonal-logo-spring.png" alt="Color Me Too — Spring version: warm reflective rainbow with light outline" />
+              <figcaption>Spring — warm & reflective</figcaption>
+            </figure>
+            <figure>
+              <img src="/assets/seasonal-logo-summer.png" alt="Color Me Too — Summer version: cool reflective rainbow in softened saturation" />
+              <figcaption>Summer — cool & reflective (softened/chalky)</figcaption>
+            </figure>
+            <figure>
+              <img src="/assets/seasonal-logo-autumn.png" alt="Color Me Too — Autumn version: warm absorbent rainbow with richer saturation and dark outline" />
+              <figcaption>Autumn — warm & absorbent (rich, grounded)</figcaption>
+            </figure>
+            <figure>
+              <img src="/assets/seasonal-logo-winter.png" alt="Color Me Too — Winter version: cool absorbent with icy left, jewel right, and neutral grays center" />
+              <figcaption>Winter — cool & absorbent (icy ↔ jewel with neutrals)</figcaption>
+            </figure>
+          </div>
+
+          <h2 id="neutral">Neutral bridge palettes</h2>
+          <p>Many people sit close to the center. For them, bridge palettes make life easy — <em>Spring↔Summer</em>, <em>Summer↔Winter</em>, <em>Winter↔Autumn</em>, and <em>Autumn↔Spring</em>. Use the bridge in shared spaces (home décor, team branding), then express your exact season in personal spaces.</p>
+
+          <h2 id="how">How to test yourself</h2>
+          <ul>
+            <li><strong>White balance first.</strong> Correct the photo before sampling. A magenta cast will lie to you.</li>
+            <li><strong>Sample multiple spots.</strong> Cheek mid-tones, forehead, jaw shadow; average in Lab and note the hue angle.</li>
+            <li><strong>Look at reflectivity.</strong> Do your best colors look like they’re bouncing light (reflective) or drinking it in (absorbent)?</li>
+            <li><strong>Confirm with quick drapes.</strong> Try 2–3 colors from adjacent seasons and note which makes your eyes clearer and skin smoother.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- RIGHT COLUMN / SIDEBAR -->
+      <aside class="card" aria-label="Sidebar">
+        <h2>Quick links</h2>
+        <p><a href="#companion">Hunter/Gatherer/Scavenger</a></p>
+        <p><a href="#neutral">Bridge palettes</a></p>
+        <p><a href="#how">Self-test guide</a></p>
+        <hr style="border:none;border-top:1px solid var(--ring);margin:1rem 0" />
+        <h2>Ask the Colormans</h2>
+        <p><strong>Dr. Colorman</strong> answers technical questions about color (Delta E, white balance, hue angles).<br/>
+        <strong>Mrs. Dr. Colorman (“Ja Ja”)</strong> answers questions of the heart — frequently quoting Marilyn Monroe.</p>
+        <p><span class="tag">Advice</span> <span class="tag">Tutorials</span> <span class="tag">Case Studies</span></p>
+      </aside>
+    </div>
+
+    <!-- COMPANION PIECE -->
+    <section id="companion" class="card" aria-labelledby="h-companion" style="margin-top:1.5rem">
+      <h1 id="h-companion">Hunter • Gatherer • Scavenger — the Strategy of Style</h1>
+      <p class="byline">A companion essay on how different instincts show up in color and design — and how to climb the food chain with grace.</p>
+      <article>
+        <p>People don’t approach style the same way. Some of us hunt: we go straight for bold statements and high contrast. Others gather: we build wardrobes quietly, one harmonious piece at a time. And some of us scavenge: we remix, repurpose, and make surprising things work together. All three can be brilliant — if you know your season and play to your strengths.</p>
+
+        <h2>Hunters (decisive, high‑signal)</h2>
+        <ul>
+          <li><strong>Signature move:</strong> clean lines, confident contrast; favors <em>Winter</em> or saturated <em>Autumn</em> looks.</li>
+          <li><strong>Color tactic:</strong> few colors, strong value gaps; icy brights or deep neutrals.</li>
+          <li><strong>Watch‑out:</strong> can read severe if the person is naturally reflective (Spring/Summer). Add one soft element.</li>
+        </ul>
+
+        <h2>Gatherers (harmonious, long‑game)</h2>
+        <ul>
+          <li><strong>Signature move:</strong> subtle blends and repeats; thrives in <em>Spring</em> and <em>Summer</em> palettes.</li>
+          <li><strong>Color tactic:</strong> analogous hues, echoing undertones; textures that feel lived‑in.</li>
+          <li><strong>Watch‑out:</strong> can fade on stage. Anchor with a crisp neutral or a polished metal.
+        </ul>
+
+        <h2>Scavengers (inventive, remixers)</h2>
+        <ul>
+          <li><strong>Signature move:</strong> finds gems anywhere; mixes eras and price points.</li>
+          <li><strong>Color tactic:</strong> bridge palettes and clever accessories tie it all together.</li>
+          <li><strong>Watch‑out:</strong> chaos risk. Choose one season as the backbone; let anything else be an accent.</li>
+        </ul>
+
+        <div class="callout"><strong>Climbing the food chain:</strong> Pick your base season, own one tactic (hunt, gather, or scavenge), and add a second as needed. Consistency beats perfection.</div>
+
+        <h2>For couples & families</h2>
+        <p>Shared spaces work best when you choose a temperature lane first (cool or warm), then dial reflectivity. Example: a <em>Summer + Winter</em> couple keeps common rooms on the cool side; each person’s private space leans into their exact season. The same method works for brand teams and photo shoots.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="y"></span> Color Me Too • Built with love by the Colormans.
+    </div>
+  </footer>
+  <script>
+    // set year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

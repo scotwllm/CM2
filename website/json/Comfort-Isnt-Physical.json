@@ -1,0 +1,77 @@
+{
+  "title": "Comfort Isn't Just Physical",
+  "teaser": "To be truly comfortable, you must be confident. After all, can you truly be comfortable when you're afraid of being embarrassed?",
+  "publish-date": "2025-09-02",
+  "authors": [
+    {
+      "name": "Dr. Colorman",
+      "headshot": {
+        "src": "png/Dr-Colorman-avatar.png",
+        "alt": "Dr. Colorman in lab coat with blue tie",
+        "aspect-ratio": "1:1"
+      }
+    },
+    {
+      "name": "Mrs. Dr. Colorman",
+      "headshot": {
+        "src": "png/Mrs-Dr_Colorman.png",
+        "alt": "Mrs. Dr. Colorman in golden faux fox fur and chandelier earrings",
+        "aspect-ratio": "2:3"
+      }
+    }
+  ],
+  "executive-summary": {
+    "text": "Many men dismiss seasonal color analysis as unnecessary, claiming they just want to be comfortable. But true comfort includes confidence — and few things are more uncomfortable than being caught in clothes that make you feel invisible, mismatched, or embarrassed.",
+    "style": "highlight"
+  },
+  "body": [
+    {
+      "type": "image",
+      "src": "png/dr-colorman-avatar.png",
+      "alt": "Dr. Colorman in lab coat with blue tie",
+      "aspect-ratio": "1:1"
+    },
+      {
+      "type": "html",
+      "content": "<p>“I just want to be comfortable.” It’s a fair statement — and a universal one. But comfort isn’t just about fabric softness or fit. It’s about how you feel when someone important sees you unexpectedly. On laundry day, when you’re stuck wearing the stuff at the bottom of your drawer — the faded shirt, the pants that don’t match, the colors that wash you out — comfort evaporates. What replaces it is embarrassment.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>Embarrassment is one of the most uncomfortable feelings a man can experience. It’s not just about being seen — it’s about being misread. When your clothes don’t reflect who you are, you lose control of the message you’re sending. And for men who’ve fought hard to be taken seriously, that loss matters.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>Mrs. Dr. Colorman recalls her dear friend, Svetlana Živojinović, who once applied for a job at the Department of Applied Psychometry in Upper Tennisvania. The hiring manager saw her the day before the interview, scrubbing laundry in what she claimed was a laundromat. “Eet vas rrreally a cdeek,” Ja Ja later clarified. “She vas veddyy embarrassed. Vater got on her shirdt. She looked like she vas planning to feesh, not interview.”</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>According to a 1997 study by Dr. Borna Svitolina at the University of Lower Brno, 61% of individuals who were seen in laundry-day outfits during key social encounters — such as job interviews, first dates, or surprise run-ins with exes — reported being friend-zoned, overlooked, or mistaken for someone less competent. The remaining 39% had insecure wives who wanted their husbands to look bad.</p>"
+    },
+      {
+      "type": "image",
+      "src": "png/Mrs-Dr-Colorman-avatar.png",
+      "alt": "Mrs. Dr. Colorman in golden faux fox fur and chandelier earrings",
+      "aspect-ratio": "2:3"
+    },
+    {
+      "type": "html",
+      "content": "<p><strong>Mrs. Dr. Colorman:</strong> “Most people vear black because zey zink eet makes zem look thin. It makes most people look like a black hole.”</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>Seasonal color analysis isn’t about fashion. It’s about strategy. It helps you identify the tones that harmonize with your natural coloring — skin undertone, eye depth, hair contrast — so your presence feels cohesive and intentional. You don’t have to memorize palettes or chase trends. You just need to know what works for you, so even your simplest outfit feels like a choice, not a compromise.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>Comfort isn’t passive. It’s earned. And when you understand your colors, you don’t just look better — you feel more like yourself. That’s the kind of comfort worth investing in.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p><strong>Mrs. Dr. Colorman:</strong> “Vhen you buy clothes in your palette, you look good even on laundry day.”</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p><strong>Dr. Colorman:</strong> “We don’t want to set unreasonable expectations. Wearing colors in your palette won’t change you from a frog into a prince. Wearing colors outside of your palette will turn from a prince into a frog, though. That’s uncomfortable.”</p>"
+    }
+  ]
+}

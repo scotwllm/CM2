@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Why Knowing Your Colors Matters • The Hunter/Gatherer/Scavenger Playbook</title>
+  <meta name="description" content="A publish-ready essay connecting seasonal color analysis to the hunter/gatherer/scavenger path of upward mobility — with corporate, humorous, and poetic variants you can reuse." />
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="masthead wrap">
+      <a class="site-logo" href="/"> 
+        <img id="season-logo" src="" alt="Color Me Too seasonal logo" decoding="async" />
+      </a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/store/">Store</a>
+        <a href="/about/">About</a>
+        <a href="/tools/">Tools</a>
+      </nav>
+      <form class="top-search" action="/search" method="get" role="search">
+        <input type="search" name="q" placeholder="Search…" aria-label="Search" />
+      </form>
+    </div>
+    <div class="wrap">
+      <div class="kicker">Essay</div>
+      <h1>Why Knowing Your Colors Matters</h1>
+      <p class="lead">Because camouflage is how you survive the climb. If you weren’t born at the top of the food chain, you have two choices: be invisible — or be strategic. Seasonal palettes give outsiders a quiet advantage in systems ruled by silent cues.</p>
+      <div class="season-badge" id="season-badge" aria-live="polite">
+        <span class="season-dot"></span>
+        <span>Loading today’s palette…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+    <!-- MAIN ESSAY -->
+    <article class="card" id="main-content" aria-labelledby="h-core">
+      <!-- … your existing article content exactly as-is … -->
+    </article>
+
+    <!-- SIDEBAR -->
+    <aside class="card chat" id="chat" aria-label="Ask Dr & Mrs Dr Colorman">
+      <h2 class="sr-only">Ask Dr & Mrs Dr Colorman</h2>
+      <div class="chat-persona" role="tablist" aria-label="Choose who answers">
+        <button type="button" role="tab" aria-selected="true" data-persona="dr" title="Dr. Colorman">Dr.</button>
+        <button type="button" role="tab" aria-selected="false" data-persona="mrs" title="Mrs. Dr. Colorman">Mrs.</button>
+      </div>
+      <ol class="chat-log" role="log" aria-live="polite" aria-relevant="additions"></ol>
+      <form id="chat-form" class="chat-form" autocomplete="off">
+        <label for="chat-q" class="sr-only">Your question</label>
+        <input id="chat-q" name="q" type="text" inputmode="text" placeholder="Ask a question…" required />
+        <button type="submit" class="send">Send</button>
+      </form>
+      <p class="chat-note">Answers are for guidance, not medical advice. Stored locally on your device.</p>
+    </aside>
+  </main>
+
+  <section class="wrap card" aria-label="CTA" style="margin-top:1rem">
+    <h2>Put this to work</h2>
+    <p>Book a palette session, get your starter wardrobe list, and learn how to tune rooms (and teams) using reflective vs. absorbent color strategy. Yes — even for mixed-season couples and offices.</p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="y"></span> Color Me Too • All seasons welcome.</p>
+    </div>
+  </footer>
+
+  <noscript><style>.season-badge span:last-child{opacity:.7} .season-badge span:last-child::after{content:' (enable JavaScript to load today’s palette)';}</style></noscript>
+</body>
+</html>

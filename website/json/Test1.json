@@ -1,0 +1,25 @@
+{
+  "title": "Color Test 1",
+  "publish-date": "2025-09-04",
+  "authors": [
+    { "name": "Dr. Colorman and Mrs. Dr. Colorman" }
+  ],
+  "executive-summary": {
+    "text": "This test reveals how instinctive color preferences shift when human context is added. Choose the image you like the best. There are no wrong answers. But there is a right one.",
+    "style": "highlight"
+  },
+  "body": [
+    {
+      "type": "html",
+      "content": "<div id='test'><p id='instructions'>Mentally rank the quadrants from most to least favorite.</p><img id='testImage' src='png/Test1a.png' alt='Beginner Color Test Step 1' style='width:100%; max-width:1200px; height:auto; display:block; margin:1rem auto;' /><div style='text-align: center;'><button id='backButton' style='margin:1rem; padding:0.5rem 1rem;'>Back</button><button id='nextButton' style='margin:1rem; padding:0.5rem 1rem;'>Next</button></div></div>"
+    },
+    {
+      "type": "html",
+      "content": "<div id='commentary' style='display:none; margin-top: 2rem;'><div style='display: flex; align-items: flex-start;'><div style='flex: 1;'><p>Dahling, dahling, dahling. She is taking over my body. I am being possessed by the late Bette Davis.<br><br></p><ul style='margin-top: 1rem; padding-left: 1.2rem;'><li>The mustard shirt makes him look like his muzzer was school bus.</li><li>The teal looks good. For five minutes.</li><li>Olive? Have you been here all day?</li><li>Periwinkle? I'm a good girl, and I don't make adolescent junior high school boy jokes. Anymore. But I would make a fine mother-in-law.</li></ul></div><div style='margin-left: 2rem;'><img src='png/MrsDrColormanTest1.png' alt='Mrs. Dr. Colorman' style='width: 140px; border-radius: 8px;' /></div></div></div>"
+    },
+    {
+      "type": "html",
+      "content": "<script>\n  let step = 1;\n  document.getElementById('nextButton').addEventListener('click', () => {\n    if (step === 1) {\n      document.getElementById('testImage').src = 'png/Test1b.png';\n      document.getElementById('commentary').style.display = 'block';\n      step++;\n    } else if (step === 2) {\n      document.getElementById('test').innerHTML = \"<img src='png/Test1c.png' alt='Final Commentary' style='width:100%; max-width:1200px; height:auto; display:block; margin:1rem auto;' />\";\n      step++;\n    }\n  });\n</script>"
+    }
+  ]
+}

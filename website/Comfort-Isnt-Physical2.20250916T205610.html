@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support Our Work</title>
+  <link rel="stylesheet" href="css/site.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    .page-wrapper {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>
+      <div class="header-content">
+        <img src="png/logo.png" alt="Color Me Too" class="logo" />
+        <nav>
+          <a href="#">Link 1</a>
+          <a href="#">Link 2</a>
+          <a href="#">Link 3</a>
+        </nav>
+        <button class="hamburger">☰</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <main class="main-content">
+        <h1 id="title"></h1>
+        <p id="byline"></p>
+        <p id="executive-summary"></p>
+        <div id="body"></div>
+        <p class="published-date">Published: <span id="publish-date"></span></p>
+        <p class="copyright">&copy; 2025 ColorMeToo.com. All rights reserved.</p>
+      </main>
+
+      <aside class="chatbox">
+        <div class="chat-messages" id="chat-messages"></div>
+        <div class="chat-input">
+          <input type="text" id="chat-input" placeholder="Type a message..." />
+          <button id="send-button">Send</button>
+        </div>
+      </aside>
+    </div>
+
+    <p class="daymod4result"></p>
+  </div>
+
+  <script src="js/daymod4.js"></script>
+  <script>
+    const n = daymod4(); // expects 0–3
+    document.querySelector('img.logo').src = `png/logo${n}.png`;
+
+    if (n === 1) {
+      document.body.style.backgroundColor = '#f8e6d9';
+      document.body.style.color = '#5F574A';
+    }
+    if (n === 2) {
+      document.body.style.backgroundColor = '#f1ddd6';
+      document.body.style.color = '#446986';
+    }
+    if (n === 3) {
+      document.body.style.backgroundColor = '#f1d4c1';
+      document.body.style.color = '#575046';
+    }
+    if (n === 0) {
+      document.body.style.backgroundColor = '#eecec3';
+      document.body.style.color = '#000000';
+    }
+  </script>
+
+  <script>
+    fetch('json/comfort-Isnt-Physical.json')
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById('title').textContent = data["title"];
+        document.title = data["title"];
+        document.getElementById('publish-date').textContent = data["publish-date"];
+
+       let bylineText = "";
+if (Array.isArray(data.authors)) {
+  const names = data.authors.map(author => author.name).filter(Boolean);
+  if (names.length > 0) {
+    bylineText = "By: " + names.join(" and ");
+  }
+}
+document.getElementById('byline').textContent = bylineText;
+
+        const summary = data["executive-summary"];
+        const summaryElement = document.getElementById('executive-summary');
+        if (summary && typeof summary === "object" && summary.text && summaryElement) {
+          summaryElement.textContent = summary.text;
+          summaryElement.classList.add(summary.style);
+        }
+
+        const bodyContainer = document.getElementById('body');
+        if (Array.isArray(data["body"])) {
+         data["body"].forEach(block => {
+  if (block.type === "html") {
+    const wrapper = document.createElement('div');
+    wrapper.innerHTML = block.content;
+    bodyContainer.appendChild(wrapper);
+  } else if (block.type === "image") {
+  const container = document.createElement('div');
+  container.style.display = "inline-block";
+  container.style.width = "140px";
+  container.style.margin = "0 1rem 1rem 0";
+  container.style.verticalAlign = "top";
+
+  const img = document.createElement('img');
+  img.src = block.src;
+  img.alt = block.alt || "";
+  img.style.width = "100%";
+  img.style.height = "auto";
+  img.style.borderRadius = "8px";
+  img.style.objectFit = "cover";
+
+  // Float logic
+  if (img.alt.includes("Mrs. Dr. Colorman")) {
+    container.style.float = "right";
+    container.style.margin = "0 0 1rem 1rem";
+  } else {
+    container.style.float = "left";
+  }
+
+  const caption = document.createElement('div');
+  caption.textContent = block.alt.split(" in ")[0]; // Extracts name from alt text
+  caption.style.fontSize = "0.8rem";
+  caption.style.textAlign = "center";
+  caption.style.color = "#555";
+  caption.style.marginTop = "0.3rem";
+
+  container.appendChild(img);
+  container.appendChild(caption);
+  bodyContainer.appendChild(container);
+
+
+  }
+});
+
+        }
+      })
+      .catch(error => {
+        console.error('Error loading article:', error);
+        document.getElementById('title').textContent = "Failed to load article.";
+      });
+  </script>
+
+  <script src="js/chatbox.js"></script>
+</body>
+</html>

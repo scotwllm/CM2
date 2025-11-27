@@ -1,0 +1,67 @@
+{
+  "title": "Which Season Is the Best?",
+  "primary-author": "Dr. Colorman",
+  "secondary-author": "Mrs. Dr. Colorman",
+  "publish-date": "2025-09-22",
+  "teaser": "There is one season that is most likely to help you get ahead at work. One season that is most likely to get you a date with a hottie. And that season is...",
+  "executive-summary": {
+    "style": "highlight",
+    "text": "Yours! Employers and lovers prefer people they trust. You might deny this, but we make snap judgments about people within seven seconds of meeting them. Those who say they don't? They do, but they change their mind. And that's the smart thing to do, right? Some people don't make a good first impression. Give them a chance."
+  },
+  "body": [
+    "Overcoming a bad first impression requires considerable mental effort. Can you keep a secret? Many people are lazy. They prefer to associate with people they trust because they're predictable. Harmless. No drama. Employers and lovers want to find people who have their act together, people they can rely on and relax with. They don't want to be associated with people who could bring embarrassment to them. When you are an up-and-comer in the business or dating world, you'll get where you want to go faster if you don't have to deal with the 'Is this guy going to embarrass me?' question.",
+    "Two measurable characteristics of human coloring underly which colors are included in seasonal color palettes -- the warmth or coolness of skin, hair, and eyes, and how reflective or absorbent they are of the light that shines on them. Those two bits of measurable information can point you toward the colors that will make you look your best, but perhaps more importantly, which colors have the highest embarrassment potential. You'll always look presentable when you wear your colors, and you won't waste money buying things that will make you a laughing stock.",
+{
+  "type": "image",
+  "src": "png/question-marks.png",
+  "alt": "Visual field of question marks",
+  "size": "full",
+  "layout": "background",
+  "blend": "multiply"
+},
+    
+    "Now, let's compare the seasons. Winter is the most popular season, but not because it is inherently better than the others. Our species evolved a couple of hundred thousand years ago, and we spent most of that time naked. We lived in equatorial regions exposed to high levels of ultraviolet radiation. Dark hair, skin, and eyes were essential protection from this harmful radiation. Our species began as Winters.",
+    "When we invented clothing, we were able to move into cooler areas. We encountered a problem, however -- we need some ultraviolet light to penetrate deep into our skin to create vitamin B9, also known as folate, which is crucial during periods of rapid growth and development, such as pregnancy and infancy. As we expanded north, those with less melanin and more pheomelanin fared better than those who were richly melanated. ",
+    "Territorial expansion was a relatively recent development in evolutionary terms, and populations in the lower light areas of the world are smaller than in the hot regions. The reason Winter is the most popular season is that it has a head start. Clothing manufacturers know this, and they produce more goods that flatter that season. There are many more Winters compared to Springs, for example, who have two evolutionary factors impacting their appearance -- pheomelanin dominance and less melanin overall. Summers also have less melanin, but they are eumelanin-dominant, like Winters. Autumns are richly melanated and pheomelanin-dominant. Let's compare the four seasons to see what makes each of them special in their own way. Winters do not own a monopoly on beauty.",
+
+    {
+  "type": "image",
+  "src": "png/Which-season-is-the-best-Winter.png",
+  "alt": "Chart showing Winter-related statistics",
+  "size": "large",
+  "layout": "center"
+},
+"Let's take a look at what makes a Winter special. We'll start with the RGB values for your average Winter, RGB [115,82,72]. These numbers mean that of the light that bounces off a Winter into our eyes, there are 115 units of long-wave (red) radiation, 82 units of medium-wave (green) radiation, and 72 units of short-wave (blue) radiation. In a balanced light situation, there is always more red than green, and more green than blue (R > G > B). If someone ever tells you they can see blue in someone's skin, you can either tell them they're seeing things or you can keep that to yourself. The blue light that reflects will bind with an equal amount of green and red to form a base luminance of gray. In the second line of the chart, you see 72 units of red, green, and blue combine and form the gray ring around the circles on the right. That leaves 43 units of red and 10 units of green. The green will combine with the remaining red and create 20 units of yellow. After that, there are still 33 units of red. Since there is more red, we add RGB [33,0,0] on top of the gray circle, turning it reddish, and then we add the RGB [10,10,0] on top of that. ",
+"You'll notice values for Hue, Luminance, Saturation, and Brightness. These are slightly advanced calculations that we'll go over in detail elsewhere. They play a significant role in determining the best colors for each season.",
+
+{
+  "type": "image",
+  "src": "png/Which-season-is-the-best-Spring.png",
+  "alt": "Chart showing Spring-related statistics",
+  "size": "large",
+  "layout": "center"
+},
+"Let's look at Winter's opposite, Spring. More light reflects off a Spring compared to a Winter, and you can see a lighter gray circle at the base of the skin-tone color stack. After subtracting the gray, the 24 remaining green units will combine with 24 remaining red units, creating 48 yellow units, leaving us with 29 red units. Since there is more yellow, we add RGB[24,24,0] on top of the gray, which creates the greenish band. When we add the red, we end up with the average Spring skin tone. Historically, when yellow dominates over red in human skin, it is categorized as a warm skin tone. ",
+"As you can see, the hue is much higher than that of Winter, as are the luminance and brightness. Many people use those terms interchangeably, but there is an important distinction. Luminance is a measure of total light energy. In this case, we have 449 units of combined R, G, and B light. Pure white has 765 units (255 x 3), so Springs reflect about 59% of the light that hits them. That's their luminance. If they were standing next to a pole that was painted RGB[179,0,0], those 179 units of light would be brighter than the 449 units reflecting off the Spring. Brightness measures how intensely one set of cones in our eyes are stimulated. The red pole's 179 units of red are greater than the Spring's 177 units, and it is therefore brighter. ",
+{
+  "type": "image",
+  "src": "png/Which-season-is-the-best-Summer.png",
+  "alt": "Chart showing Summer-related statistics",
+  "size": "large",
+  "layout": "center"
+},
+"Springs and Summers can be challenging to tell apart sometimes, and that's because they reflect a lot of light but not a lot of color. The average Spring's coloring is 83% gray (372/449). The average Summer's coloring is 87% gray. Red dominates the remainder, so they often appear a bit pinkish. Of the four seasons, Summers have the least amount of color. If you were wondering why Summer is considered a cool season, it's not. It's hot as Hell. So how do we escape the heat? We get into the shade. Shade adds a little bit of gray to everything, and no one looks better in mid-level grays than Summers. They're the masters of turning dull into dullicious.",
+
+{
+  "type": "image",
+  "src": "png/Which-season-is-the-best-Autumn.png",
+  "alt": "Chart showing Autumn-related statistics",
+  "size": "large",
+  "layout": "center"
+},
+"Many Summers and Autumns get mischaracterized. Light Autumns can have low contrast between their skin, hair, and eyes, just like Summers. If you catch a Summer at golden hour, as the sun first falls below the horizon, their coloring can look warm. Our eyes, brains, and emotions play tricks on us, causing us to see things that are not real. Who wouldn't like to be described as warm? The way we explain what we observe creates biases that influence how we form memories. Before you know it, a Summer is dying their hair golden blond and looking ridiculous.",
+"It is essential to use electronic equipment that is free from emotional biases when diagnosing someone's season. When the analyst has accurately determined someone's season, the client may have a reason for wanting to look like a different one. We still live in a country where we have the freedom to express ourselves however we like, and an analyst can show you how to achieve your appearance goal efficiently. But no one season looks better than the others, and one must know how to make the most of what they've been given before trying to be something they are not. Ariane Grande in Wicked is a perfect example.",
+"But, anyway, let's talk about Autumn. All humans are tints, tones, and shades of orange. Autumns are the most saturated of all the seasons, because, of the light they reflect, they reflect the most orange (68 of 260 total light units, 26%). They've got the most 'flavor.' "   
+    
+  ]
+}

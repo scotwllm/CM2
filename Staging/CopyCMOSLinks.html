@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Chicago Manual of Style — TOC Builder</title>
+<style>
+  body { font: 16px/1.5 system-ui, Segoe UI, Roboto, Arial, sans-serif; margin: 2rem; }
+  h1 { margin-bottom: .5rem; }
+  .row { display: grid; gap: 1rem; }
+  .inputBox { border: 1px solid #ddd; padding: .75rem; border-radius: .5rem; min-height: 8rem; }
+  .hint { color: #666; font-size: .9rem; margin: .25rem 0 1rem; }
+  button { padding: .5rem .9rem; border: 1px solid #bbb; border-radius: .5rem; background: #f6f6f6; cursor: pointer; }
+  button:hover { background: #eee; }
+  .controls { display:flex; gap:.5rem; align-items:center; margin:.5rem 0 1rem; }
+  #filter { flex:1; padding:.5rem .75rem; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { display: grid; grid-template-columns: minmax(3.5rem, auto) 1fr; gap: .75rem; padding: .25rem 0; }
+  li + li { border-top: 1px solid #eee; }
+  .num { color: #555; white-space: nowrap; }
+  a { color: #0057d8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<h1>Chicago Manual of Style — TOC</h1>
+<p class="hint">1) Copy the TOC from CMS. 2) Click in the box below and paste (Ctrl/Cmd+V). 3) Click “Build TOC”.</p>
+
+<div id="pasteArea" class="inputBox" contenteditable="true">
+  <em>Paste the CMS TOC here (you can paste rich text; links will be preserved if your browser keeps them).</em>
+</div>
+
+<div class="controls">
+  <button id="build">Build TOC</button>
+  <input id="filter" type="search" placeholder="Type to filter (e.g., italic, brackets, quotation)..." />
+  <button id="copyHtml">Copy generated HTML</button>
+</div>
+
+<ul id="toc"></ul>
+
+<ul id="toc"></ul>
+
+</body>
+</html>

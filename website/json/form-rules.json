@@ -1,0 +1,34 @@
+{
+  "form": "contact",
+  "fields": [
+    {
+      "name": "name",
+      "label": "Your Name",
+      "required": true,
+      "minLength": 2,
+      "maxLength": 100,
+     "pattern": "^[A-Za-z\\s.'-]{2,}$",
+      "errorMessage": "Name must be 2–100 characters and contain only letters, spaces, hyphens, or apostrophes."
+    },
+    {
+      "name": "email",
+      "label": "Your Email",
+      "required": true,
+      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$",
+      "errorMessage": "Please enter a valid email address."
+    },
+    {
+      "name": "message",
+      "label": "Your Message",
+      "required": true,
+      "minLength": 10,
+      "maxLength": 2000,
+      "sanitize": true,
+      "errorMessage": "Message must be at least 10 characters. HTML tags will be stripped."
+    }
+  ],
+  "submit": {
+    "buttonText": "Send Message",
+    "lockUntilValid": true
+  }
+}

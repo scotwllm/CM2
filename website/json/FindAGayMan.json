@@ -1,0 +1,72 @@
+{
+  "title": "Dear Mrs. Dr. Colorman",
+  "publish-date": "2025-10-23",
+  "authors": [
+    { "name": "Mrs. Dr. Colorman" }
+  ],
+  "executive-summary": {
+    "text": "After a night of serious drunking, Brooke, 23F, and Larry, 22M, who have been intimate (but not sexual) friends for a long time, have a text fight over some behavior from the night before. Brooke is feeling queasy either from too much tequila or over her relationship with Larry.",
+    "style": "highlight"
+  },
+  "body": [
+
+    {
+      "type": "html",
+      "content": "<p>Sweetie, he's in love with you. He knows you're not in love with him. He's hoping one day you'll see the light. If you're not comfortable with him loving you, you need to break it off. Think back to when you first knew each other. Did you ever think he was attractive? Guys can sense that and hold on to it for a long, long time. Drinking lowers our inhibitions. Did you ever flirt with him when you were drunk? You might have thought you were being playful, but he saw it differently. You said he's like your rock, that you feel safe around him, and he's always there for you when times are tough. Is that what attracts you to him?</p>",
+      "class": "translate"
+    },
+    {
+      "type": "html",
+      "content": "<p>You feel guilty because you have been using him and have no intention or desire to give him what he needs in return. It's not all your fault, though. He led you to believe he was OK with that. Guys expect kindness to be reciprocated. Give a guy a gift, and he will be neurotic until he gives you one in return. Girls are cool with simply saying, 'Thank you!', and accepting it. Maybe a kiss on the cheek. Prettier girls often feel like just being in their presence is a gift equal in value to the one they received. If you want a male best friend, go find a fem gay guy to sip cosmos and chill with. Help him find someone to love, and he'll feel like he owes you big time. You'll have a friend you will never be jealous of for the rest of your life.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>Here’s the truth: there’s no such thing as “the best color.” You could wear your scientifically perfect shade, but if the fabric is cheap and the fit is off, it won’t matter. Meanwhile, a well-made garment in a slightly off-tone will still get compliments—because quality and confidence beat precision every time.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>Color analysis isn’t about perfection. It’s about ease. It’s about stacking the deck so you don’t have to think. You’re not trying too hard—you’re trying once, and letting the system do the rest.</p>"
+    },
+        {
+      "type": "persona-note",
+      "persona": "Mrs. Dr. Colorman",
+      "avatar": "png/Mrs-Dr-Colorman-avatar.png",
+      "note": "Nobody works harder than someone who don't know what they want",
+      "side": "right",
+      "class": "translate"
+    },
+    {
+      "type": "html",
+      "content": "<p>Trying too hard is exhausting. But trying once—and getting it right—is a power move. When you buy clothing in your season, everything goes together. You don’t need to mix and match, second-guess, or ask anyone if your outfit “works.” It does. Automatically.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>And here’s the kicker: it saves you money. You’ll wear those clothes until they fall off of you. You won’t waste cash on impulse buys that turn into closet compost. You won’t chase trends or settle for “meh” pieces that never leave the hanger. You’ll build a wardrobe that’s lean, loyal, and low-maintenance.</p>"
+    },
+    {
+      "type": "html",
+      "content": "<p>Still worried about effort? You don’t even have to shop. Hire a personal shopper who knows your palette. Or sit down with a color expert online and build your wardrobe together. You’ll get compliments without even trying—because the system does the work for you.</p>"
+    },
+    {
+      "type": "persona-note",
+      "persona": "Mrs. Dr. Colorman",
+      "avatar": "png/Mrs-Dr-Colorman-avatar.png",
+      "note": "Dahling, don't make stedeotype. Not all gay guys are tdained for zees. Not all veemen vant so many seasons. For example, nuns.",
+      "side": "right"
+    },
+    {
+      "type": "persona-note",
+      "persona": "Dr. Colorman",
+      "avatar": "png/Dr-Colorman-avatar.png",
+      "note": "My love, as always you are correct. My apologies to all the gay guys and nuns. No offense was intended.",
+      "side": "left"
+    },
+    {
+      "type": "persona-note",
+      "persona": "Mrs. Dr. Colorman",
+      "avatar": "png/MrsDrColormanTest1.png",
+      "note": "Dahling. Let me teach to ju elegance, OK? Ze most elegant thing in ze world is a naked man running as fast as he can. Let me finish. Elegance is not compression—zat’s for trash compactors. Elegance is distillation. Ze diamond is pure carbon, arranged so perfectly it becomes light itself. Programmers use ze word 'elegant' for code zat expresses truth with no excess. Ancient Greeks knew zis. Zey sculpted ze human form to reveal clarity, not decoration. Elegance is not softness. It is truth. It is purity. It is ze moment when nothing can be removed—because everything left is essential.",
+      "side": "right"
+    }
+  ]
+}

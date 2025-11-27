@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Starter</title>
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <img src="images/logo.svg" alt="Brand logo" />
+        <span>Site Title</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Articles</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="layout wrap">
+    <article class="content">
+      <h1>Responsive Layout Starter</h1>
+      <p class="translate">
+        This is the main content area. On large screens it occupies the left/center;
+        on small screens it stacks above the sidebar.
+      </p>
+
+      <figure>
+        <img src="images/hero.jpg" alt="Sample responsive image" />
+        <figcaption>Images scale fluidly within their container.</figcaption>
+      </figure>
+
+      <h2>Section heading</h2>
+      <p class="translate">
+        Use semantic HTML, fluid type, and CSS grid to adapt without breakage.
+      </p>
+    </article>
+
+    <aside class="sidebar" aria-label="Sidebar">
+      <section class="card">
+        <h2>Sidebar widget</h2>
+        <p>Put related links, calls-to-action, or summaries here.</p>
+      </section>
+      <section class="card">
+        <h2>Another widget</h2>
+        <ul class="list-plain">
+          <li><a href="#">Resource one</a></li>
+          <li><a href="#">Resource two</a></li>
+          <li><a href="#">Resource three</a></li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="translate">© <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- end of body -->
+  <script src="js/translator-rules.js"></script>
+  <script src="js/translator.js"></script>
+  <script src="js/site.js"></script>
+
+</body>
+</html>
+
